@@ -4,7 +4,7 @@ description: 09 December 2026 · 10:30–11:30 · CR6 | SONG Chaoyang
 
 # 21 Final Project Showcase
 
-Join the final showcase on **Wednesday, 9 December 2026, 10:30–11:30 GST (UTC+4), in Classroom 6 (CR6)**. Sign in during the first five minutes and stay through the awards. Each team will present its project, demonstrate its system and answer a question before the next team begins.
+Join the final showcase on **Wednesday, 9 December 2026, 10:30–11:30 GST (UTC+4), in Classroom 6 (CR6)**. Sign in during the first five minutes and stay through the awards. Each team will present its project and demonstrate its system. Classmates can ask questions after each briefing.
 
 ## Before class
 
@@ -17,7 +17,7 @@ Join the final showcase on **Wednesday, 9 December 2026, 10:30–11:30 GST (UTC+
 | Time (GST) | Activity |
 | --- | --- |
 | 10:30–10:35 | Sign the attendance sheet and collect your team-marked voting notes. |
-| 10:35–11:11 | **Team01 → Team02 → Team03 → Team04 → Team05 → Team06 → Team07 → Team08.** Each team has 3 minutes for its briefing and demo, 1 minute for Q&A, then 30 seconds for handover. |
+| 10:35–11:11 | **Team01 → Team02 → Team03 → Team04 → Team05 → Team06 → Team07 → Team08.** Each team has 3 minutes for its briefing and demo, up to 1 minute for questions from classmates, then 30 seconds for handover. |
 | 11:11–11:19 | Visit the posters, discuss the projects and spend your voting credits. |
 | 11:19–11:24 | Voting closes. The TA and helpers count the notes while poster discussions continue. |
 | 11:24–11:29 | The instructor announces the results and presents the team awards. |
@@ -25,11 +25,11 @@ Join the final showcase on **Wednesday, 9 December 2026, 10:30–11:30 GST (UTC+
 
 ## Team presentations and Q&A
 
-Rehearse a **three-minute briefing** using an excerpt from your submitted Class 20 video. The teaching team will preload the videos on one laptop. Give the TA your playback cue. The recorded soundtrack will be muted so the audience can hear your speaker. Captions can stay on. This format follows the [RSS guidance for a live presentation over video](https://roboticsconference.org/2026/information/presentationInstructions/).
+Rehearse a **three-minute briefing** using an excerpt from your submitted Class 20 video. Your submitted video is embedded in the showcase PowerPoint and starts automatically when your team’s video slide appears. Confirm your playback cue with the TA before class. This format follows the [RSS guidance for a live presentation over video](https://roboticsconference.org/2026/information/presentationInstructions/).
 
-During your slot, have one teammate explain the problem, contribution and main result while another runs the prepared demo alongside the video. Point to one moment in the footage and explain what it shows. If the robot stops, continue the briefing using the video so your team still gets its question time.
+During your slot, have one teammate explain the problem, contribution and main result while another runs the prepared demo alongside the video. Point to one moment in the footage and explain what it shows. If the robot stops, continue the briefing using the video.
 
-**Q&A follows your presentation immediately.** The instructor moderates one minute of questions. Any member of the presenting team can answer. The other teams stay in the audience until their turn. Use the poster session for longer discussions.
+**Classmates have the floor after each briefing.** Raise your hand if you have a question. Any member of the presenting team can answer. Allow up to one minute for discussion. If no one has a question, thank the team and move straight to the handover. Use the poster session for longer discussions.
 
 ## Poster review and voting
 
@@ -51,7 +51,7 @@ The teaching team selects the recipients of all six awards listed below using th
 | **Best Experience Generation Award** | The most effective generation of useful experience for learning or evaluation. |
 | **Best Live Demo Award** | The clearest, most convincing live demonstration of a working system. |
 | **Best Poster Award** | The clearest visual explanation of the project, results and contribution. |
-| **Best Presentation Award** | The clearest live presentation and answers to questions. |
+| **Best Presentation Award** | Clarity of the live presentation and of any responses to classmates’ questions. |
 | **Best Reality Check Award** | The clearest evidence of what works, what fails and where the claim stops. |
 
 ## Submission references
