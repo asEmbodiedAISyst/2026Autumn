@@ -20,7 +20,7 @@ Join the final showcase on **Wednesday, 9 December 2026, 10:30–11:30 GST (UTC+
 | 10:35–11:11 | **Team01 → Team02 → Team03 → Team04 → Team05 → Team06 → Team07 → Team08.** Each team has 3 minutes for its briefing and demo, up to 1 minute for questions from classmates, then 30 seconds for handover. |
 | 11:11–11:19 | Visit the posters, discuss the projects and spend your voting credits. |
 | 11:19–11:24 | Voting closes. The TA and helpers count the notes while poster discussions continue. |
-| 11:24–11:29 | Regroup for the six teaching-team awards, followed by Special Recognition and Audience Choice. |
+| 11:24–11:29 | Regroup for the awards. |
 | 11:29–11:30 | Closing and pack-up. |
 
 ## Team presentations and Q&A
@@ -51,7 +51,7 @@ At **11:11**, visit the displayed posters. Keep one teammate at your poster to d
 
 ## Awards
 
-The instructor will present the **six teaching-team awards first**, in the order below. Your voting credits determine the **two peer awards** announced afterward. All eight awards are for showcase recognition and have no effect on course marks.
+The instructor will present the **six teaching-team awards first**, in the order below. Your votes will shape the final two reveals. All eight awards are for showcase recognition and have no effect on course marks.
 
 | Award | Recognises |
 | --- | --- |
@@ -61,13 +61,6 @@ The instructor will present the **six teaching-team awards first**, in the order
 | **Best Poster Award** | The clearest visual explanation of the project, results and contribution. |
 | **Best Presentation Award** | A clear briefing that connects the team’s contribution to evidence from its video or demo. |
 | **Best Reality Check Award** | The clearest evidence of what works, what fails and where the claim stops. |
-
-### Final two reveals
-
-1. **Special Recognition — “Fail beautifully”** goes to the team with the **lowest verified credit total**. The instructor will highlight one contribution worth a second look. “Fail beautifully” is an invitation for the next experiment: when a trial surprises you, show what you learned.
-2. **Audience Choice — “Inspire generously”** goes to the team with the **highest verified credit total**. Share how you achieved the moment that caught your classmates’ attention so someone else can build on it.
-
-The instructor will announce each of these two teams with its verified credit total. **Both receive the same prize** because a contribution worth a second look can teach the class as much as one that drew the most votes.
 
 ## Submission references
 
