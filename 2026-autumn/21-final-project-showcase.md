@@ -43,7 +43,7 @@ At **11:11**, visit the displayed posters. Keep one teammate at your poster to d
 
 Every team will hear its credit total and receive an award. The teams with the lowest and highest totals will be revealed last, each with a special recognition. Peer credits determine audience recognition. Course marks follow the published assessment criteria.
 
-The teaching team also recognises achievements in the following categories.
+The teaching team selects the recipients of all six awards listed below using the criteria in the table.
 
 | Award | Recognises |
 | --- | --- |
