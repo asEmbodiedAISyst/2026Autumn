@@ -31,6 +31,16 @@ During your slot, have one teammate explain the problem, contribution and main r
 
 **Classmates have the floor after each briefing.** Raise your hand if you have a question. Any member of the presenting team can answer. Allow up to one minute for discussion. If no one has a question, thank the team and move straight to the handover. Use the poster session for longer discussions.
 
+### Oral briefing rubric
+
+**Your team can earn all 10 points from the briefing and demo alone, even if nobody asks a question.** If a classmate does ask, your reply is another opportunity to show technical understanding. The same 10-point rubric applies either way.
+
+| Criterion | Points | What earns full credit |
+| --- | ---: | --- |
+| Briefing | 4 | State the problem, what your team contributed and your main result. |
+| Evidence | 3 | Point to a specific moment or result in your video or live demo and describe what happened. |
+| Technical understanding | 3 | Explain what that evidence supports, identify a meaningful limit of the result, or describe an uncertainty and how you would test it. |
+
 ## Poster review and voting
 
 At **11:11**, visit the displayed posters. Keep one teammate at your poster to discuss your contribution, your main result and its limits. Rotate hosts halfway through so everyone can visit other teams and vote.
