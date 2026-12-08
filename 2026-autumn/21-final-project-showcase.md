@@ -57,7 +57,7 @@ The instructor will present the **six teaching-team awards first**, in the order
 | --- | --- |
 | **Best Embodied AI Project Award** | The strongest integration of embodiment, experience and intelligent behaviour, supported by evidence. |
 | **Best Experience Generation Award** | The most effective generation of useful experience for learning or evaluation. |
-| **Best Live Demo Award** | The clearest, most convincing live demonstration of a working system. |
+| **Best Live Demo Award** | A clear demonstration that lets the audience see how the physical system works. |
 | **Best Poster Award** | The clearest visual explanation of the project, results and contribution. |
 | **Best Presentation Award** | A clear briefing that connects the team’s contribution to evidence from its video or demo. |
 | **Best Reality Check Award** | The clearest evidence of what works, what fails and where the claim stops. |
