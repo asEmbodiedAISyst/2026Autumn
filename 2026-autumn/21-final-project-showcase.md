@@ -4,41 +4,46 @@ description: 09 December 2026 · 10:30–11:30 · CR6 | SONG Chaoyang
 
 # 21 Final Project Showcase
 
-The **2026 Autumn showcase** brings all eight teams together for live presentations, questions, posters and awards. We adapt [RSS's live presentation over video](https://roboticsconference.org/2026/information/presentationInstructions/) to our class: **each team's presentation is followed immediately by its own Q&A**, with the other teams in the audience.
+Join the final showcase on **Wednesday, 9 December 2026, 10:30–11:30 GST (UTC+4), in Classroom 6 (CR6)**. Sign in during the first five minutes and stay through the awards. Each team will present its project, demonstrate its system and answer a question before the next team begins.
 
-Follow the project scope and demonstration plan agreed with the instructor under the [course assessment guidance](student.md#project-scope-and-assessment-guidance). The video-backed presentation is required for every team. Conditional instructions for operating hardware below are operating arrangements, not approval of a simulation-only assessment scope or a new requirement for every team to run hardware live. Live demonstrations and awards do not replace the assessed code, results and video.
+## Before class
+
+- **Using a course robot?** Contact the TA in advance to reserve it and confirm any handover with another team.
+- **Bringing your own robot?** Notify the TA in advance. Bring the robot and its equipment early enough to set up and test before 10:30.
+- **Prepare your station.** The TA will be in CR6 from **10:00** with the reserved robots. Before class, the TA will hang all eight printed posters and place a numbered voting box in front of each one. Have your live demo ready by **10:30**. Confirm who will operate the robot and how to stop and reset it. Follow the demonstration plan agreed with your instructor under the [course assessment guidance](student.md#project-scope-and-assessment-guidance).
 
 ## Session programme
 
-All times are Abu Dhabi time (UTC+4). The showcase takes place in Classroom 6 (CR6).
-
-| Time | Activity |
+| Time (GST) | Activity |
 | --- | --- |
-| 10:30–10:34 | Opening and final playback check |
-| 10:34–11:10 | **Team01–Team08**, in order. Each team has 3 minutes to present, 1 minute for Q&A and 30 seconds to switch. |
-| 11:10–11:24 | Posters and live demonstrations in parallel |
-| 11:24–11:28 | Awards |
-| 11:28–11:30 | Wrap-up and cleanup |
+| 10:30–10:35 | Sign the attendance sheet and collect your team-marked voting notes. |
+| 10:35–11:11 | **Team01 → Team02 → Team03 → Team04 → Team05 → Team06 → Team07 → Team08.** Each team has 3 minutes for its briefing and demo, 1 minute for Q&A, then 30 seconds for handover. |
+| 11:11–11:19 | Visit the posters, discuss the projects and spend your voting credits. |
+| 11:19–11:24 | Voting closes. The TA and helpers count the notes while poster discussions continue. |
+| 11:24–11:29 | The instructor announces the results and presents the team awards. |
+| 11:29–11:30 | Closing and pack-up. |
 
 ## Team presentations and Q&A
 
-All members of the presenting team come to the front. A team speaker has three minutes to present live. Rehearse a three-minute excerpt from the submitted video and know where to start playback.
+Rehearse a **three-minute briefing** using an excerpt from your submitted Class 20 video. The teaching team will preload the videos on one laptop. Give the TA your playback cue. The recorded soundtrack will be muted so the audience can hear your speaker. Captions can stay on. This format follows the [RSS guidance for a live presentation over video](https://roboticsconference.org/2026/information/presentationInstructions/).
 
-Use the video already submitted for Class 20, with its recorded soundtrack muted during playback. Explain the project live; existing captions can remain visible. No second video file or additional slide deck is required.
+During your slot, have one teammate explain the problem, contribution and main result while another runs the prepared demo alongside the video. Point to one moment in the footage and explain what it shows. If the robot stops, continue the briefing using the video so your team still gets its question time.
 
-**Immediately after the talk, the whole presenting team stays at the front for one minute of Q&A.** The other seven teams remain in the audience and ask questions, alongside the teaching team. The instructor moderates; relevant team members answer. Allow 30 seconds for the next team to take over. Continue longer technical discussions at the posters and demonstrations.
+**Q&A follows your presentation immediately.** The instructor moderates one minute of questions. Any member of the presenting team can answer. The other teams stay in the audience until their turn. Use the poster session for longer discussions.
 
-## Poster session
+## Poster review and voting
 
-All teams then present their submitted posters at their assigned stations in CR6, alongside any live demonstrations. Keep at least one member at each poster and rotate roles so others can visit projects. All members should remain available for questions from the teaching team.
+At **11:11**, visit the displayed posters. Keep one teammate at your poster to discuss your contribution, your main result and its limits. Rotate hosts halfway through so everyone can visit other teams and vote.
 
-Explain your contribution, main result and important limitation. Use your submitted repository, results or video for detail. Distinguish your evidence from published examples and identify changes since the collected submission.
-
-If operating physical hardware, use the tested configuration and confirm the operator, stop and reset arrangements with the instructor/TA.
+- At sign-in, each student receives **20 notes worth 5 credits each**, for a total of **100 credits**. Every note carries the **voter’s team number**.
+- Spend **all 100 credits** by putting your notes in the numbered boxes in front of **other teams’ posters**. You may give all 20 notes to one other team or divide them among several. A note placed in your own team’s box does not count.
+- **Voting closes at 11:19.** The teaching team will give a one-minute warning. Stay for the count and awards.
 
 ## Awards
 
-The four-minute awards session celebrates the projects and presentations.
+Every team will hear its credit total and receive an award. The teams with the lowest and highest totals will be revealed last, each with a special recognition. Peer credits determine audience recognition. Course marks follow the published assessment criteria.
+
+The teaching team also recognises achievements in the following categories.
 
 | Award | Recognises |
 | --- | --- |
@@ -49,10 +54,6 @@ The four-minute awards session celebrates the projects and presentations.
 | **Best Presentation Award** | The clearest live presentation and answers to questions. |
 | **Best Reality Check Award** | The clearest evidence of what works, what fails and where the claim stops. |
 
-The teaching team selects these awards. Live demonstrations can take place during the poster session. These awards recognise achievement and do not change course grades.
-
-## Arrive ready
-
-Prepare your poster and demonstration station before 10:30. The teaching team preloads the eight submitted videos on one laptop. Rehearse your three-minute excerpt with muted playback and bring a device that can open your repository and results.
+## Submission references
 
 Use the artifacts already submitted under [Poster submission](module-05-final-project-submissions/18-final-poster-submission.md#submission-requirements), [Class 19 — Code](module-05-final-project-submissions/19-final-code-submission.md) and [Class 20 — Video](module-05-final-project-submissions/20-final-video-submission.md). **Class 21 adds no new submission.** Check the [course deadlines](student.md#important-deadlines) for the submission times.
